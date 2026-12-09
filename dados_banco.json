@@ -1,0 +1,42 @@
+[
+    {
+        "nome": "Giliano",
+        "cpf": "123456789-00",
+        "endereco": "Rua Manoel Serrão",
+        "data_nascimento": "20-07-1981",
+        "contas": [
+            {
+                "numero": 1,
+                "agencia": "0001",
+                "saldo": 1000.0,
+                "cpf_cliente": "123456789-00",
+                "historico": {
+                    "transacoes": [
+                        {
+                            "tipo": "Deposito",
+                            "valor": 1000.0,
+                            "data": "09-12-2026 09:49:44"
+                        }
+                    ]
+                }
+            }
+        ]
+    },
+    {
+        "nome": "Pedro",
+        "cpf": "999999999-11",
+        "endereco": "Rua Feliciano Sodre",
+        "data_nascimento": "30-05-1990",
+        "contas": [
+            {
+                "numero": 2,
+                "agencia": "0001",
+                "saldo": 0,
+                "cpf_cliente": "999999999-11",
+                "historico": {
+                    "transacoes": []
+                }
+            }
+        ]
+    }
+]

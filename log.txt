@@ -1,0 +1,7 @@
+[2026-12-09 09:47:47] Função 'criar_cliente' executada com argumentos ([<PessoaFisica: (123456789-00)>],) e {}. Retornou None
+[2026-12-09 09:48:01] Função 'criar_conta' executada com argumentos (1, [<PessoaFisica: (123456789-00)>], []) e {}. Retornou None
+[2026-12-09 09:48:50] Função 'criar_conta' executada com argumentos (1, [<PessoaFisica: (123456789-00)>], [<__main__.ContaCorrente object at 0x0000027093B20440>]) e {}. Retornou None
+[2026-12-09 09:49:44] Função 'depositar' executada com argumentos ([<PessoaFisica: (123456789-00)>],) e {}. Retornou None
+[2026-12-09 09:51:54] Função 'criar_cliente' executada com argumentos ([<PessoaFisica: (123456789-00)>, <PessoaFisica: (999999999-11)>],) e {}. Retornou None
+[2026-12-09 09:52:33] Função 'criar_conta' executada com argumentos (2, [<PessoaFisica: (123456789-00)>, <PessoaFisica: (999999999-11)>], [<__main__.ContaCorrente object at 0x0000027093B20440>, <__main__.ContaCorrente object at 0x0000027093AD91D0>]) e {}. Retornou None
+[2026-12-09 09:53:40] Função 'exibir_extrato' executada com argumentos ([<PessoaFisica: (123456789-00)>, <PessoaFisica: (999999999-11)>],) e {}. Retornou None
